@@ -1,5 +1,5 @@
 # 🛡️ Antinjekt: The Impervious Vault
-### *Autonomous Multi-Agent Defense Against Indirect Prompt Injections*
+### *Autonomous Multi-Agent Defense Against Indirect Prompt Injections(W.I.P.)*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -9,7 +9,7 @@
 
 ---
 
-## 🏗️ The Architecture: "The Vault"
+## The Architecture: "The Vault"
 
 Antinjekt doesn't just "filter" text; it treats every input as a potential biological threat, processing it through an air-gapped decontamination chamber.
 
@@ -84,7 +84,7 @@ The framework maintains a detailed `research_notes.md` and `results/benchmark_lo
 python view_logs.py
 ```
 
-## 🤝 Contributing
+## Contributing
 This is an active security research project. If you find a payload that can "break the vault," please open an issue or submit a PR with the new test case added to the Gauntlet.
 
 ---
